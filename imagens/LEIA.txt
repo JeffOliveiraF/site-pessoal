@@ -1,0 +1,1 @@
+imagens: coloque aqui as fotos do site (veja GUIA.md).

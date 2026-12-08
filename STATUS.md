@@ -23,7 +23,7 @@ Todos os itens do brief concluídos.
 ## Atualizações
 * 06/12/2026: imagens dos projetos do Revit (TCC) e do TQS colocadas no site.
 * 08/12/2026: nova obra "Área de lazer de empreendimento residencial" (em andamento), com grade de 6 fotos escolhidas da pasta "Instagram - Fotos da obra" do Google Drive. Conferido no celular (390 px, sem rolagem lateral) e no computador. Commit 7251abf.
-* 08/12/2026: texto e legendas da área de lazer corrigidos conforme os RDOs: a laje nervurada e os eletrodutos não foram da equipe. Agora mostra só o que a equipe fez: acabamento das bordas curvas e aberturas circulares (lixamento, chapisco, tela, reboco), pilares redondos e andaimes. Foto com eletrodutos trocada por uma da borda com chapisco e tela.
+* 08/12/2026: texto e legendas da área de lazer corrigidos conforme os RDOs: a laje nervurada e os eletrodutos não foram da equipe. Agora mostra só o que a equipe fez: acabamento das bordas curvas e aberturas circulares (lixamento, chapisco, tela, reboco), pilares redondos e andaimes. Foto com eletrodutos trocada por uma da borda com chapisco e tela. Commit 5cfe316.
 
 ## Próximos passos
 1. Depois de 18/12/2026: colocar o número do CREA (GUIA.md, item 2).

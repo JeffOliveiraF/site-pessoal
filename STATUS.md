@@ -22,7 +22,7 @@ Todos os itens do brief concluídos.
 
 ## Atualizações
 * 06/12/2026: imagens dos projetos do Revit (TCC) e do TQS colocadas no site.
-* 08/12/2026: nova obra "Área de lazer de empreendimento residencial" (em andamento), com grade de 6 fotos escolhidas da pasta "Instagram - Fotos da obra" do Google Drive. Conferido no celular (390 px, sem rolagem lateral) e no computador.
+* 08/12/2026: nova obra "Área de lazer de empreendimento residencial" (em andamento), com grade de 6 fotos escolhidas da pasta "Instagram - Fotos da obra" do Google Drive. Conferido no celular (390 px, sem rolagem lateral) e no computador. Commit 7251abf.
 
 ## Próximos passos
 1. Depois de 18/12/2026: colocar o número do CREA (GUIA.md, item 2).

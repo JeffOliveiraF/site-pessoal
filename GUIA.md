@@ -72,6 +72,8 @@ O texto do `alt` descreve a foto (ajuda quem usa leitor de tela e o Google).
 <img class="foto-perfil" src="imagens/foto-perfil.jpg" alt="Foto de Jefferson Oliveira, engenheiro civil">
 ```
 
+**Obra com várias fotos:** o primeiro bloco da parte EXPERIÊNCIA EM OBRAS (área de lazer) mostra uma grade de fotos. Cada foto é um bloco `<figure>`, com a foto (`img`) e a legenda (`figcaption`). Para mais uma foto, copie um `<figure>...</figure>` inteiro e troque o nome do arquivo e a legenda. Para trocar uma foto, basta pôr o arquivo novo na pasta imagens com o mesmo nome (por exemplo `obra-lazer-01.jpg`).
+
 Use só fotos suas, tiradas por você ou com autorização. Cuidado para não aparecer placa, logo ou nome de empresa na foto.
 
 ## 4. Acrescentar uma obra, um projeto ou um serviço
